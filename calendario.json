@@ -1,50 +1,33 @@
 [
- {
-  "quando": "2026-11-27",
-  "urgenza": "verifica",
-  "capo": "Controllo delle 48 ore",
-  "cosa": "Guarda i preferiti dei tre ripubblicati. Riferimento misurato: la media del mercato a due giorni e' 5,2 preferiti, e chi ne ha 4 o piu' vende nel 57 % dei casi contro il 25 % di chi ne ha zero. Se dopo la foto corretta il piumino e la TNF bianca sono risaliti, la copertina era la causa. Se sono ANCORA a zero, la mia diagnosi era sbagliata e il problema e' altrove: dimmelo e ricomincio da capo invece di insistere."
- },
- {
-  "quando": "2026-11-28",
+ {"quando": "2026-12-01",
+  "urgenza": "subito",
+  "copre_id": 10965219788,
+  "cosa": "Ripubblicala un'ultima volta, al mattino fra le 8 e le 10, con la foto a giacca chiusa gia' in copertina. Ha 4 visualizzazioni in 5 giorni: la spinta dei primi giorni l'ha spesa quando la copertina mostrava la giacca aperta e il logo nascosto, e ora e' sepolta. Non ha preferiti, quindi non perdi niente. Prezzo 35, che va bene: nel mercato donna la mediana e' 40 e le impermeabili stanno a 45.",
+  "consiglio": 35},
+
+ {"quando": "2026-12-01",
   "urgenza": "nota",
-  "copre_id": 10582821139,
-  "capo": "Carhartt WIP XS verde oliva (online a 38)",
-  "cosa": "La parente non la cuce e una sartoria non vale la pena: su un capo da 35 euro quindici di cucitura sono meta' del guadagno. Vendila com'e': foto nuove, una dedicata al polsino scucito, e ripubblicala a 32. Le Carhartt XS vendute hanno mediana 35 e meta' sono andate sotto i 35, quindi a 38 eri sopra la zona dove si vende davvero. E le XS vendono comunque meno: 27 % contro il 36 % di M e L, a parita' di prezzo.",
-  "consiglio": 32
- },
- {
-  "quando": "2026-11-28",
-  "urgenza": "nota",
-  "capo": "Completo Jacare",
-  "cosa": "Stiralo e fotografalo: senza foto curate non si vende. Sul prezzo non ho una misura, il mercato Jacare e' minuscolo: 14 annunci in tutto, i due completi confrontabili chiedono 40 e 85 euro, quasi tutto il resto e' donna. Parti da 45 e guarda cosa succede nella prima settimana.",
-  "consiglio": 45
- },
- {
-  "quando": "2026-11-28",
-  "urgenza": "ripubblica",
-  "copre_id": 10702700382,
-  "capo": "Calvin Klein gilet bordeaux",
-  "cosa": "Ripubblicalo, con una copertina nuova, sempre a 28. Ha 18 giorni e solo 4 preferiti: pochi da perdere, e un annuncio nuovo riparte dalla prima settimana, quella in cui si vende nel 24 % dei casi contro il 3,6 % della terza. E' il contrario del piumino, che di preferiti ne aveva 13. Il prezzo lascialo: 192 gilet Calvin Klein in vendita, mediana 21, terzo quartile 39. Taglia XL, che e' fra quelle che vendono meglio.",
-  "consiglio": 28
- },
- {
-  "quando": "2027-03-01",
-  "urgenza": "nota",
-  "capo": "Blazer",
-  "cosa": "Da pubblicare adesso: i blazer si vendono in primavera, a dicembre dormono."
- },
- {
-  "quando": "2026-11-28",
-  "urgenza": "nota",
-  "capo": "Carhartt nera M - solo se e' arrivata",
-  "cosa": "Arriva fra il 27 e il 1. Se oggi c'e', portala dalla parente per la scucitura al polsino. Se non e' ancora arrivata sposta questo promemoria al giorno in cui la ritiri: il bottone 'sposta a' e' qui sotto."
- },
- {
-  "quando": "2026-12-02",
+  "capo": "Le due Carhartt dal sarto",
+  "cosa": "Porta il WIP XS verde oliva e la nera M per i polsini. Chiedi il prezzo per tutte e due insieme: sulla nera la cucitura vale (la rivendi 50, mediana delle Carhartt M su 211 vendite), sul WIP XS molto meno (mediana 35 su 25 vendite). Se per il WIP chiedono piu' di 10 euro, lascia perdere e rimettilo online com'e' a 32 col polsino fotografato."},
+
+ {"quando": "2026-12-03",
   "urgenza": "nota",
   "capo": "Carhartt nera M - pubblicala",
-  "cosa": "Il mattino dopo la cucitura, fra le 8 e le 10, a 50 euro: e' la mediana dei venduti delle Carhartt taglia M (211 vendite), e la M e' una delle taglie che vendono meglio. Pagata 18, ti e' costata 24,10: a 50 guadagni 26 netti. Se sull'etichetta c'e' Detroit, Michigan o Active, 60. Sposta la data se la cucitura slitta.",
-  "consiglio": 50
- }
+  "cosa": "Appena torna dal sarto, al mattino fra le 8 e le 10, a 50 euro: mediana dei venduti delle Carhartt taglia M (211 vendite), e la M e' fra le taglie che vendono meglio. Pagata 18, ti e' costata 24,10: a 50 guadagni 26 netti. Se sull'etichetta c'e' Detroit, Michigan o Active, 60. Foto a capo chiuso, steso, maniche simmetriche, logo in vista. Sposta la data se il sarto tarda.",
+  "consiglio": 50},
+
+ {"quando": "2026-12-03",
+  "urgenza": "nota",
+  "capo": "Completo Jacare - il manichino",
+  "cosa": "Prima di comprare qualcosa prova gratis: giacca su una gruccia appesa a una porta o a un gancio, muro liscio dietro, luce di giorno di lato, pantaloni piegati sulla barra della gruccia. A terra un completo non ha linea, hai ragione. Se decidi di comprare un busto da manichino (25-40 euro) non lo compri per lo Jacare: lo compri per tutte le giacche che venderai dopo. Che le foto su manichino vendano di piu' NON l'ho misurato e non ho modo di misurarlo: per gli annunci altrui ho i prezzi, non le immagini."},
+
+ {"quando": "2026-12-05",
+  "urgenza": "nota",
+  "capo": "Marlboro MCS - quando torna il reso",
+  "cosa": "Quando il cappotto rientra, controlla in che stato torna PRIMA di rimetterlo online, e fotografa tutto quello che trovi di diverso. Poi ripubblicalo al mattino: era partito a 35 e aveva venduto in 3 giorni, quindi il prezzo era giusto. Sposta la data al giorno in cui arriva davvero."},
+
+ {"quando": "2027-03-01",
+  "urgenza": "nota",
+  "capo": "Blazer",
+  "cosa": "Da pubblicare adesso: i blazer si vendono in primavera, a dicembre dormono."}
 ]

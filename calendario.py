@@ -39,6 +39,7 @@ DOCS = ROOT / "docs"
 # cosa vuol dire ogni colore, scritto una volta sola
 LEGENDA = [
     ("venduto", "€", "venduto: giorno gia' passato"),
+    ("reso", "↩", "venduto e poi reso: l'incasso non c'e'"),
     ("subito", "!", "oggi, senza rinviare"),
     ("ripubblica", "R", "due settimane online: ripubblica"),
     ("alza", "+", "prezzo sotto la fascia che rende"),
@@ -68,11 +69,18 @@ def vendite(con):
             continue
         prezzo = c["sold_price"] or c["price"]
         giorni = (giorno - nato).days
+        reso = bool(c["reso"]) if "reso" in c.keys() else False
+        if reso:
+            cosa = f"venduto dopo {giorni} giorni, poi RESO: l'incasso non c'e'"
+        elif giorni <= 0:
+            cosa = "venduto il giorno stesso che l'hai pubblicato"
+        elif giorni == 1:
+            cosa = "venduto dopo 1 giorno online"
+        else:
+            cosa = f"venduto dopo {giorni} giorni online"
         fuori.append({
-            "data": giorno, "urgenza": "venduto", "giorni": giorni,
-            "cosa": ("venduto il giorno stesso che l'hai pubblicato" if giorni <= 0
-                     else f"venduto dopo {giorni} giorno online" if giorni == 1
-                     else f"venduto dopo {giorni} giorni online"),
+            "data": giorno, "urgenza": "reso" if reso else "venduto", "giorni": giorni,
+            "cosa": cosa,
             "capo": c["title"], "prezzo": prezzo, "consiglio": None, "fascia": None,
             "fav": c["favourites"], "id": c["id"], "foto": c["photo"], "passato": True,
         })
@@ -162,6 +170,8 @@ background:var(--muted)}
 .g.u-subito::after,.g.u-ripubblica::after,.g.u-alza::after{background:var(--accent)}
 .g.u-verifica::after{background:var(--warn)}
 .g.u-venduto::after{background:var(--good)}
+.g.u-reso::after{background:var(--warn)}
+.task.reso .numeri{color:var(--warn)}
 .g.u-aspetta::after{background:var(--grid)}
 .g.spento .foto{opacity:.28}
 .g.spento::after{background:var(--grid)}
@@ -192,6 +202,7 @@ font:inherit;font-size:13px;padding:8px 10px;border-radius:10px}
 .legenda i.subito,.legenda i.ripubblica,.legenda i.alza{background:var(--accent)}
 .legenda i.verifica{background:var(--warn)}
 .legenda i.venduto{background:var(--good)}
+.legenda i.reso{background:var(--warn)}
 .legenda i.aspetta{background:var(--grid)}
 @media(max-width:360px){.g{min-height:50px}.mini{width:14px;height:19px}}
 """

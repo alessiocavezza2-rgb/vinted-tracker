@@ -1,33 +1,47 @@
 [
- {"quando": "2026-12-01",
+ {
+  "quando": "2026-12-01",
   "urgenza": "subito",
   "copre_id": 10965219788,
   "cosa": "Ripubblicala un'ultima volta, al mattino fra le 8 e le 10, con la foto a giacca chiusa gia' in copertina. Ha 4 visualizzazioni in 5 giorni: la spinta dei primi giorni l'ha spesa quando la copertina mostrava la giacca aperta e il logo nascosto, e ora e' sepolta. Non ha preferiti, quindi non perdi niente. Prezzo 35, che va bene: nel mercato donna la mediana e' 40 e le impermeabili stanno a 45.",
-  "consiglio": 35},
-
- {"quando": "2026-12-01",
+  "consiglio": 35
+ },
+ {
+  "quando": "2026-12-01",
   "urgenza": "nota",
   "capo": "Le due Carhartt dal sarto",
-  "cosa": "Porta il WIP XS verde oliva e la nera M per i polsini. Chiedi il prezzo per tutte e due insieme: sulla nera la cucitura vale (la rivendi 50, mediana delle Carhartt M su 211 vendite), sul WIP XS molto meno (mediana 35 su 25 vendite). Se per il WIP chiedono piu' di 10 euro, lascia perdere e rimettilo online com'e' a 32 col polsino fotografato."},
-
- {"quando": "2026-12-03",
+  "cosa": "Porta il WIP XS verde oliva e la nera M per i polsini. Chiedi il prezzo per tutte e due insieme: sulla nera la cucitura vale (la rivendi 50, mediana delle Carhartt M su 211 vendite), sul WIP XS molto meno (mediana 35 su 25 vendite). Se per il WIP chiedono piu' di 10 euro, lascia perdere e rimettilo online com'e' a 32 col polsino fotografato."
+ },
+ {
+  "quando": "2026-12-03",
   "urgenza": "nota",
   "capo": "Carhartt nera M - pubblicala",
   "cosa": "Appena torna dal sarto, al mattino fra le 8 e le 10, a 50 euro: mediana dei venduti delle Carhartt taglia M (211 vendite), e la M e' fra le taglie che vendono meglio. Pagata 18, ti e' costata 24,10: a 50 guadagni 26 netti. Se sull'etichetta c'e' Detroit, Michigan o Active, 60. Foto a capo chiuso, steso, maniche simmetriche, logo in vista. Sposta la data se il sarto tarda.",
-  "consiglio": 50},
-
- {"quando": "2026-12-03",
+  "consiglio": 50
+ },
+ {
+  "quando": "2026-12-03",
   "urgenza": "nota",
   "capo": "Completo Jacare - il manichino",
-  "cosa": "Prima di comprare qualcosa prova gratis: giacca su una gruccia appesa a una porta o a un gancio, muro liscio dietro, luce di giorno di lato, pantaloni piegati sulla barra della gruccia. A terra un completo non ha linea, hai ragione. Se decidi di comprare un busto da manichino (25-40 euro) non lo compri per lo Jacare: lo compri per tutte le giacche che venderai dopo. Che le foto su manichino vendano di piu' NON l'ho misurato e non ho modo di misurarlo: per gli annunci altrui ho i prezzi, non le immagini."},
-
- {"quando": "2026-12-05",
+  "cosa": "Prima di comprare qualcosa prova gratis: giacca su una gruccia appesa a una porta o a un gancio, muro liscio dietro, luce di giorno di lato, pantaloni piegati sulla barra della gruccia. A terra un completo non ha linea, hai ragione. Se decidi di comprare un busto da manichino (25-40 euro) non lo compri per lo Jacare: lo compri per tutte le giacche che venderai dopo. Che le foto su manichino vendano di piu' NON l'ho misurato e non ho modo di misurarlo: per gli annunci altrui ho i prezzi, non le immagini."
+ },
+ {
+  "quando": "2026-12-05",
   "urgenza": "nota",
   "capo": "Marlboro MCS - quando torna il reso",
-  "cosa": "Quando il cappotto rientra, controlla in che stato torna PRIMA di rimetterlo online, e fotografa tutto quello che trovi di diverso. Poi ripubblicalo al mattino: era partito a 35 e aveva venduto in 3 giorni, quindi il prezzo era giusto. Sposta la data al giorno in cui arriva davvero."},
-
- {"quando": "2027-03-01",
+  "cosa": "Quando il cappotto rientra, controlla in che stato torna PRIMA di rimetterlo online, e fotografa tutto quello che trovi di diverso. Poi ripubblicalo al mattino: era partito a 35 e aveva venduto in 3 giorni, quindi il prezzo era giusto. Sposta la data al giorno in cui arriva davvero."
+ },
+ {
+  "quando": "2026-12-03",
   "urgenza": "nota",
-  "capo": "Blazer",
-  "cosa": "Da pubblicare adesso: i blazer si vendono in primavera, a dicembre dormono."}
+  "capo": "Trench Icom",
+  "cosa": "Pubblicalo a 25 euro, al mattino, foto a capo CHIUSO e steso. Non e' una misura: di Icom ci sono quattro trench in vendita in tutto (12, 15, 20 e 25 euro, nessuno venduto che io sappia) e la marca non la cerca nessuno, quindi compete come trench generico. Li' la mediana e' 35 ma la tirano su Burberry e Fay a 220-600; senza marca nota si sta sui 15-20. Dopo due giorni guarda i preferiti: 4 o piu' e il prezzo va bene, zero o uno e il problema sono foto o prezzo.",
+  "consiglio": 25
+ },
+ {
+  "quando": "2026-12-05",
+  "urgenza": "nota",
+  "capo": "Blazer - l'ho spostato, ecco perche'",
+  "cosa": "Ti avevo detto di tenerlo fino a marzo perche' 'i blazer si vendono in primavera'. L'ho misurato e non regge: i capi leggeri vendono il 39,4 % a settembre e il 40,9 % a ottobre, non calano. Pubblicalo adesso insieme al trench. Se tutti e due muoiono con zero preferiti mentre la roba invernale ne prende, allora la stagione conta davvero e il prossimo lo parcheggiamo con un motivo vero. Se non ti convince, riportalo a marzo col pulsante: e' roba tua."
+ }
 ]

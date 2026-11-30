@@ -55,3 +55,6 @@ jobs:
             git push && break
             git pull --rebase -X theirs || { git checkout --theirs . ; git add -A ; GIT_EDITOR=true git rebase --continue ; }
           done
+
+# parser degli annunci aggiornato il 30/11/2026 (Vinted ha spostato i dati
+# nell'alt delle immagini): questa riga fa ripartire subito la raccolta.

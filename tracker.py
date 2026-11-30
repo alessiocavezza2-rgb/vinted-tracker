@@ -37,7 +37,13 @@ TEMPLATE = ROOT / "dashboard_template.html"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/128.0 Safari/537.36")
 
+# Vinted descrive l'annuncio sempre nella stessa stringa ("Titolo, Brand: X,
+# Condizioni: Y, Taglia: Z, 24.90 EUR") ma a fine novembre 2026 l'ha spostata
+# dal title del link all'alt dell'immagine. Tengo tutte e due le forme: se un
+# giorno tornano indietro, il tracker non si ferma di nuovo.
 ITEM_RE = re.compile(r'<a href="/items/(\d+)[^"]*"[^>]*title="([^"]*)"')
+ITEM_IMG_RE = re.compile(
+    r'<img[^>]*\salt="([^"]*)"[^>]*data-testid="product-item-id-(\d+)--image--img"')
 TITLE_RE = re.compile(
     r'^(?P<title>.*?), Brand: (?P<brand>[^,]*), Condizioni: (?P<cond>[^,]*), '
     r'Taglia: (?P<size>[^,]*), (?P<price>[\d.,]+) €', re.S)
@@ -158,9 +164,11 @@ def session():
 
 def parse_items(page_html):
     items = {}
-    for m in ITEM_RE.finditer(page_html):
-        iid = int(m.group(1))
-        t = TITLE_RE.match(html.unescape(m.group(2)))
+    coppie = [(int(m.group(1)), m.group(2)) for m in ITEM_RE.finditer(page_html)]
+    if not coppie:
+        coppie = [(int(m.group(2)), m.group(1)) for m in ITEM_IMG_RE.finditer(page_html)]
+    for iid, descrizione in coppie:
+        t = TITLE_RE.match(html.unescape(descrizione))
         if not t:
             continue
         try:

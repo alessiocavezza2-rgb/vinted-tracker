@@ -564,7 +564,11 @@ def ripubblicati(capi):
     tolto? Controlla" su un capo che e' li' davanti, appena rifatto.
 
     Il riconoscimento e' sul titolo: stesso titolo normalizzato e annuncio
-    nuovo nato entro due giorni dalla sparizione del vecchio.
+    nuovo nato entro una settimana dalla sparizione del vecchio. La finestra
+    era di due giorni, ma e' tarata sui passaggi del bot: quando il bot e'
+    stato fermo quattro giorni (il parser rotto, fine novembre 2026) la
+    ripubblicazione del Calvin Klein non e' stata riconosciuta. Il segnale
+    forte e' il titolo identico, non la distanza esatta.
     """
     def chiave(t):
         return re.sub(r"\W+", "", (t or "").lower())[:40]
@@ -591,7 +595,7 @@ def ripubblicati(capi):
                 nato = quando(nuovo["first_seen"])
                 if nuovo["id"] == vecchio["id"] or not nato:
                     continue
-                if timedelta(0) <= nato - sparito <= timedelta(days=2):
+                if timedelta(0) <= nato - sparito <= timedelta(days=7):
                     fuori.add(vecchio["id"])
     return fuori
 
@@ -648,7 +652,11 @@ def calendario(con, rif):
 
     righe = []
     for c in capi:
-        if c["sold"] or c["id"] in rifatti:
+        # 'ritirato' = tolto da Vinted di proposito (per una riparazione, per
+        # ripensamento). Non e' ne' venduto ne' sparito: senza questa riga il
+        # calendario chiedeva per una settimana "venduto o tolto? Controlla"
+        # su un capo che sei stato tu a togliere.
+        if c["sold"] or c["id"] in rifatti or (c["ritirato"] if "ritirato" in c else 0):
             continue
         try:
             nato = datetime.fromisoformat((c["first_seen"] or "").replace("Z", "+00:00"))

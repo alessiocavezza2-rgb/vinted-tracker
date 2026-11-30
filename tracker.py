@@ -146,7 +146,7 @@ def db():
             pass          # colonna gia' presente
     # la miniatura dei miei capi, per il calendario: e' un indirizzo del CDN di
     # Vinted, non scarico nessuna immagine.
-    for col in ("photo TEXT", "reso INTEGER DEFAULT 0"):
+    for col in ("photo TEXT", "reso INTEGER DEFAULT 0", "ritirato INTEGER DEFAULT 0"):
         try:
             con.execute(f"ALTER TABLE mine ADD COLUMN {col}")
         except sqlite3.OperationalError:

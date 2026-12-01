@@ -1,24 +1,25 @@
-[2026-11-30 22:49:44] === fetch ===
-[2026-11-30 22:50:00]   carhartt_giacche_uomo: 384 annunci su 4 pagine, nuovi 384, campionati 6
-[2026-11-30 22:50:15]   carhartt_felpe_uomo: 384 annunci su 4 pagine, nuovi 383, campionati 6
-[2026-11-30 22:50:31]   carhartt_jeans_uomo: 384 annunci su 4 pagine, nuovi 374, campionati 6
-[2026-11-30 22:50:48]   nike_giacche_uomo: 384 annunci su 4 pagine, nuovi 382, campionati 6
-[2026-11-30 22:51:00]   nike_felpe_uomo: 384 annunci su 4 pagine, nuovi 382, campionati 6
-[2026-11-30 22:51:15]   nike_tshirt_uomo: 384 annunci su 4 pagine, nuovi 380, campionati 6
-[2026-11-30 22:51:30]   adidas_giacche_uomo: 384 annunci su 4 pagine, nuovi 381, campionati 6
-[2026-11-30 22:51:48]   adidas_felpe_uomo: 384 annunci su 4 pagine, nuovi 382, campionati 6
-[2026-11-30 22:52:04]   adidas_tshirt_uomo: 384 annunci su 4 pagine, nuovi 384, campionati 6
-[2026-11-30 22:52:19]   levis_jeans_uomo: 384 annunci su 4 pagine, nuovi 383, campionati 6
-[2026-11-30 22:52:34]   levis_jeans_donna: 384 annunci su 4 pagine, nuovi 383, campionati 6
-[2026-11-30 22:52:50]   levis_giacche_denim_uomo: 384 annunci su 4 pagine, nuovi 382, campionati 6
-[2026-11-30 22:53:05]   tnf_giacche_uomo: 384 annunci su 4 pagine, nuovi 381, campionati 6
-[2026-11-30 22:53:21]   wrangler_jeans_uomo: 383 annunci su 4 pagine, nuovi 381, campionati 6
-[2026-11-30 22:53:33]   wrangler_jeans_donna: 384 annunci su 4 pagine, nuovi 362, campionati 6
-[2026-11-30 22:53:48]   wrangler_giacche_denim_uomo: 384 annunci su 4 pagine, nuovi 138, campionati 6
-[2026-11-30 22:53:49] i miei annunci: 4 totali, 4 attivi, 13 preferiti
-[2026-11-30 22:54:11] fornitori: 5/7 box disponibili
-[2026-11-30 22:54:11] === check ===
-[2026-11-30 22:54:11] check: 320 annunci da verificare
-[2026-12-01 00:42:48] check: esiti {'deleted': 60, 'sold': 61, 'active': 199}
-[2026-12-01 00:42:48] pulizia database: 73455 -> 27961 righe
-[2026-12-01 00:42:49] dashboard generata: 16 ricerche, 27961 annunci, 22010 seguiti, 7325 venduti, 27 giorni di dati
+[2026-12-01 07:48:00] === fetch ===
+[2026-12-01 07:48:16]   carhartt_giacche_uomo: 384 annunci su 4 pagine, nuovi 108, campionati 6
+[2026-12-01 07:48:29]   carhartt_felpe_uomo: 384 annunci su 4 pagine, nuovi 21, campionati 6
+[2026-12-01 07:48:44]   carhartt_jeans_uomo: 384 annunci su 4 pagine, nuovi 26, campionati 6
+[2026-12-01 07:48:58]   nike_giacche_uomo: 384 annunci su 4 pagine, nuovi 228, campionati 6
+[2026-12-01 07:49:16]   nike_felpe_uomo: 384 annunci su 4 pagine, nuovi 198, campionati 6
+[2026-12-01 07:49:32]   nike_tshirt_uomo: 384 annunci su 4 pagine, nuovi 147, campionati 6
+[2026-12-01 07:49:48]   adidas_giacche_uomo: 384 annunci su 4 pagine, nuovi 133, campionati 6
+[2026-12-01 07:50:06]   adidas_felpe_uomo: 384 annunci su 4 pagine, nuovi 77, campionati 6
+[2026-12-01 07:50:22]   adidas_tshirt_uomo: 384 annunci su 4 pagine, nuovi 112, campionati 6
+[2026-12-01 07:50:38]   levis_jeans_uomo: 384 annunci su 4 pagine, nuovi 306, campionati 6
+[2026-12-01 07:50:52]   levis_jeans_donna: 384 annunci su 4 pagine, nuovi 325, campionati 6
+[2026-12-01 07:51:09]   levis_giacche_denim_uomo: 384 annunci su 4 pagine, nuovi 40, campionati 6
+[2026-12-01 07:51:24]   tnf_giacche_uomo: 384 annunci su 4 pagine, nuovi 181, campionati 6
+[2026-12-01 07:51:40]   wrangler_jeans_uomo: 384 annunci su 4 pagine, nuovi 72, campionati 6
+[2026-12-01 07:51:58]   wrangler_jeans_donna: 384 annunci su 4 pagine, nuovi 10, campionati 6
+[2026-12-01 07:52:14]   wrangler_giacche_denim_uomo: 384 annunci su 4 pagine, nuovi 0, campionati 0
+[2026-12-01 07:52:16] i miei annunci: 4 totali, 4 attivi, 13 preferiti
+[2026-12-01 07:52:39] fornitori: 5/7 box disponibili
+[2026-12-01 07:52:39] === check ===
+[2026-12-01 07:52:39] check: 320 annunci da verificare
+[2026-12-01 08:00:58]   10948461557: errore rete ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-01 08:00:58]   403 (blocco anti-bot) dopo 24 controlli: interrompo i controlli per oggi |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-01 08:00:58] check: esiti {'deleted': 7, 'active': 10, 'sold': 6}
+[2026-12-01 08:00:59] dashboard generata: 16 ricerche, 30230 annunci, 22100 seguiti, 7331 venduti, 28 giorni di dati

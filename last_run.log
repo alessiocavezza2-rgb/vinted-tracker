@@ -1,20 +1,24 @@
-[2026-11-30 10:25:44] === fetch ===
-[2026-11-30 10:25:46]   carhartt_giacche_uomo pagina 1 vuota (HTTP 200, 3821271 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Pubblicità ‌ Uomo Vestiti Abbigliamento da esterno Giacche Giacche Categoria Taglia Bra
-[2026-11-30 10:25:46]   carhartt_giacche_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
-[2026-11-30 10:27:17]   carhartt_giacche_uomo pagina 1 vuota (HTTP 200, 3821951 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Pubblicità ‌ Uomo Vestiti Abbigliamento da esterno Giacche Giacche Categoria Taglia Bra
-[2026-11-30 10:27:17]   carhartt_giacche_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
-[2026-11-30 10:28:48]   carhartt_giacche_uomo pagina 1 vuota (HTTP 200, 3821299 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Pubblicità ‌ Uomo Vestiti Abbigliamento da esterno Giacche Giacche Categoria Taglia Bra
-[2026-11-30 10:28:48]   carhartt_giacche_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
-[2026-11-30 10:30:19]   carhartt_felpe_uomo pagina 1 vuota (HTTP 200, 3813292 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Pubblicità ‌ Uomo Vestiti Maglioni e pullover Felpe e felpe con cappuccio Felpe e felpe
-[2026-11-30 10:30:19]   carhartt_felpe_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
-[2026-11-30 10:31:50]   carhartt_felpe_uomo pagina 1 vuota (HTTP 200, 3813432 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Pubblicità ‌ Uomo Vestiti Maglioni e pullover Felpe e felpe con cappuccio Felpe e felpe
-[2026-11-30 10:31:50]   carhartt_felpe_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
-[2026-11-30 10:33:21]   carhartt_felpe_uomo pagina 1 vuota (HTTP 200, 3813235 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Pubblicità ‌ Uomo Vestiti Maglioni e pullover Felpe e felpe con cappuccio Felpe e felpe
-[2026-11-30 10:33:21]   carhartt_felpe_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
-[2026-11-30 10:34:52]   carhartt_jeans_uomo pagina 1 vuota (HTTP 200, 3820201 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Pubblicità ‌ Uomo Vestiti Jeans Jeans Categoria Taglia Brand Condizioni Colore Motivo P
-[2026-11-30 10:34:52]   carhartt_jeans_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
-[2026-11-30 10:36:23]   carhartt_jeans_uomo pagina 1 vuota (HTTP 200, 3810236 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Pubblicità ‌ Uomo Vestiti Jeans Jeans Categoria Taglia Brand Condizioni Colore Motivo P
-[2026-11-30 10:36:23]   carhartt_jeans_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
-[2026-11-30 10:37:55]   carhartt_jeans_uomo pagina 1 vuota (HTTP 200, 3819489 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Pubblicità ‌ Uomo Vestiti Jeans Jeans Categoria Taglia Brand Condizioni Colore Motivo P
-[2026-11-30 10:37:55]   carhartt_jeans_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
-[2026-11-30 10:39:25] fetch: Vinted non risponde con dati, interrompo (probabile blocco dell'IP)
+[2026-11-30 22:49:44] === fetch ===
+[2026-11-30 22:50:00]   carhartt_giacche_uomo: 384 annunci su 4 pagine, nuovi 384, campionati 6
+[2026-11-30 22:50:15]   carhartt_felpe_uomo: 384 annunci su 4 pagine, nuovi 383, campionati 6
+[2026-11-30 22:50:31]   carhartt_jeans_uomo: 384 annunci su 4 pagine, nuovi 374, campionati 6
+[2026-11-30 22:50:48]   nike_giacche_uomo: 384 annunci su 4 pagine, nuovi 382, campionati 6
+[2026-11-30 22:51:00]   nike_felpe_uomo: 384 annunci su 4 pagine, nuovi 382, campionati 6
+[2026-11-30 22:51:15]   nike_tshirt_uomo: 384 annunci su 4 pagine, nuovi 380, campionati 6
+[2026-11-30 22:51:30]   adidas_giacche_uomo: 384 annunci su 4 pagine, nuovi 381, campionati 6
+[2026-11-30 22:51:48]   adidas_felpe_uomo: 384 annunci su 4 pagine, nuovi 382, campionati 6
+[2026-11-30 22:52:04]   adidas_tshirt_uomo: 384 annunci su 4 pagine, nuovi 384, campionati 6
+[2026-11-30 22:52:19]   levis_jeans_uomo: 384 annunci su 4 pagine, nuovi 383, campionati 6
+[2026-11-30 22:52:34]   levis_jeans_donna: 384 annunci su 4 pagine, nuovi 383, campionati 6
+[2026-11-30 22:52:50]   levis_giacche_denim_uomo: 384 annunci su 4 pagine, nuovi 382, campionati 6
+[2026-11-30 22:53:05]   tnf_giacche_uomo: 384 annunci su 4 pagine, nuovi 381, campionati 6
+[2026-11-30 22:53:21]   wrangler_jeans_uomo: 383 annunci su 4 pagine, nuovi 381, campionati 6
+[2026-11-30 22:53:33]   wrangler_jeans_donna: 384 annunci su 4 pagine, nuovi 362, campionati 6
+[2026-11-30 22:53:48]   wrangler_giacche_denim_uomo: 384 annunci su 4 pagine, nuovi 138, campionati 6
+[2026-11-30 22:53:49] i miei annunci: 4 totali, 4 attivi, 13 preferiti
+[2026-11-30 22:54:11] fornitori: 5/7 box disponibili
+[2026-11-30 22:54:11] === check ===
+[2026-11-30 22:54:11] check: 320 annunci da verificare
+[2026-12-01 00:42:48] check: esiti {'deleted': 60, 'sold': 61, 'active': 199}
+[2026-12-01 00:42:48] pulizia database: 73455 -> 27961 righe
+[2026-12-01 00:42:49] dashboard generata: 16 ricerche, 27961 annunci, 22010 seguiti, 7325 venduti, 27 giorni di dati

@@ -40,16 +40,23 @@ jobs:
           key: sentinella-${{ github.run_id }}
           restore-keys: sentinella-
 
+      # finche' le chiavi Telegram non sono nei Secrets del repo, non fa nulla
+      - name: Chiavi Telegram presenti?
+        id: chiavi
+        run: |
+          if [ -n "$TELEGRAM_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"
+          else echo "::notice::Mancano i secrets TELEGRAM_TOKEN / TELEGRAM_CHAT_ID: sentinella in pausa"; fi
+
       - name: Messaggio di prova
-        if: ${{ inputs.prova_telegram }}
+        if: ${{ steps.chiavi.outputs.ok && inputs.prova_telegram }}
         run: python sentinella.py --test
 
       - name: Guarda gli annunci nuovi
-        if: ${{ !inputs.prova_telegram }}
+        if: ${{ steps.chiavi.outputs.ok && !inputs.prova_telegram }}
         run: python sentinella.py
 
       - uses: actions/cache/save@v4
-        if: ${{ !inputs.prova_telegram }}
+        if: ${{ steps.chiavi.outputs.ok && !inputs.prova_telegram }}
         with:
           path: sentinella_visti.json
           key: sentinella-${{ github.run_id }}

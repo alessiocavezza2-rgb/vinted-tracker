@@ -470,10 +470,60 @@ JS = r"""
     et.appendChild(document.createTextNode('sposta a'));
     et.appendChild(data);
     azioni.appendChild(et);
+
+    /* l'ora di default e' 8:30: la fascia misurata e' 03-10, e le 10 in punto
+       sono sul bordo - il primo annuncio delle 10:05 cade nella fascia debole */
+    var oraIn=document.createElement('input');
+    oraIn.className='quando'; oraIn.type='time'; oraIn.value='08:30';
+    oraIn.setAttribute('aria-label','a che ora avvisarti');
+    var pr=document.createElement('button');
+    pr.className='btn ghost'; pr.type='button'; pr.textContent='Avvisami alle';
+    pr.onclick=function(){ promemoria(t,g,oraIn.value); };
+    var etp=document.createElement('label');
+    etp.className='sposta';
+    etp.appendChild(pr); etp.appendChild(oraIn);
+    azioni.appendChild(etp);
     corpo.appendChild(azioni);
 
     riga.appendChild(corpo);
     return riga;
+  }
+
+  /* Un sito puo' avvisare solo mentre e' aperto: inaffidabile per le 8:30.
+     Quindi genero un evento .ics e lo passo al calendario del telefono, che
+     ha le notifiche vere del sistema. Nessun server, nessun permesso. */
+  function p2ics(n){return (n<10?'0':'')+n;}
+  function icsEsc(s){return String(s).replace(/\\/g,'\\\\')
+    .replace(/;/g,'\\;').replace(/,/g,'\\,')
+    .replace(/\u000a/g,'\\n');}
+  function piega(r){
+    var out=[], i=0;
+    while(r.length-i>72){ out.push((i?' ':'')+r.substr(i,72)); i+=72; }
+    out.push((i?' ':'')+r.substr(i));
+    return out.join('\r\n');
+  }
+  function promemoria(t,g,hhmm){
+    var a=g.split('-'), o=(hhmm||'08:30').split(':');
+    var d1=new Date(+a[0],+a[1]-1,+a[2],+o[0]||8,+o[1]||0);
+    var d2=new Date(d1.getTime()+15*60000);
+    function f(d){return d.getFullYear()+p2ics(d.getMonth()+1)+p2ics(d.getDate())
+      +'T'+p2ics(d.getHours())+p2ics(d.getMinutes())+'00';}
+    var desc=t.cosa+(t.id?'\n\nhttps://www.vinted.it/items/'+t.id:'');
+    var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//VintedTracker//IT',
+      'CALSCALE:GREGORIAN','BEGIN:VEVENT',
+      'UID:'+String(t.k).replace(/[^A-Za-z0-9_-]/g,'')+'-'+g+'-'
+        +String(hhmm||'').replace(':','')+'@vinted-tracker',
+      'DTSTAMP:'+f(new Date()),'DTSTART:'+f(d1),'DTEND:'+f(d2),
+      piega('SUMMARY:'+icsEsc('Vinted: '+t.capo)),
+      piega('DESCRIPTION:'+icsEsc(desc)),
+      'BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:-PT0M',
+      piega('DESCRIPTION:'+icsEsc(t.capo)),'END:VALARM',
+      'END:VEVENT','END:VCALENDAR'];
+    var b=new Blob([L.join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'});
+    var u=URL.createObjectURL(b), x=document.createElement('a');
+    x.href=u; x.download='vinted-'+g+'.ics';
+    document.body.appendChild(x); x.click(); document.body.removeChild(x);
+    setTimeout(function(){URL.revokeObjectURL(u);},5000);
   }
 
   function testo(cls,s){

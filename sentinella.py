@@ -134,25 +134,30 @@ def esc(s):
 
 
 def messaggio(o):
-    stima = "" if o["solido"] else "\n⚠️ stima incerta: poche vendite nel gruppo"
     taglia = f" · taglia {esc(o['size'])}" if o.get("size") else ""
     return (f"🟢 <b>{o['verdetto']}</b> · {o['price']:.0f} €{taglia}\n"
             f"{esc(o['title'])} ({esc(o['brand'])}, {esc(o['condition'])})\n"
             f"Lo rivendi a ~{o['ricavo']:.0f} € · margine {o['margine']:.0f} € "
-            f"· {o['moltiplicatore']:.1f}x{stima}\n"
-            f"Riferimento: {esc(o['riferimento'])}\n"
+            f"· {o['moltiplicatore']:.1f}x\n"
+            f"Riferimento: {esc(o['riferimento'])} ({o['n_venduti']} vendite reali)\n"
             f"Le foto le guardi tu: falsi e difetti il bot non li vede.\n"
             f"{tracker.CONFIG['site']}/items/{o['id']}")
 
 
 def giudica(r, rif, fattori):
     info = radar.riferimento_per(r, rif)
-    if not info:
+    # Mai un avviso su una stima incerta: Alessio non ha altre fonti per
+    # controllarla. Se il sottogruppo ha poche vendite (oggi: TNF Summit /
+    # Gore-Tex, 12) giudico con il gruppo intero, che ne ha centinaia: piu'
+    # prudente, perche' il sottogruppo esiste proprio perche' vale di piu'.
+    while info and not info["solido"] and info.get("padre"):
+        info = rif.get(info["padre"])
+    if not info or not info["solido"]:
         return None
     ricavo, et, _ = radar.ricavo_taglia(info, r["size"], fattori)
     v, margine, molt = radar.verdetto(ricavo, r["price"])
     return {**r, "verdetto": v, "margine": margine, "moltiplicatore": molt,
-            "ricavo": ricavo, "riferimento": info["nome"], "solido": info["solido"]}
+            "ricavo": ricavo, "riferimento": info["nome"], "n_venduti": info["n_venduti"]}
 
 
 def main():

@@ -16,9 +16,11 @@ Stato: `sentinella_visti.json` (id gia' visti, con l'ora) - su GitHub sta nella
 cache di Actions, non nel repo, cosi' non si fa un commit ogni 10 minuti.
 """
 import argparse
+import io
 import json
 import os
 import random
+import re
 import sqlite3
 import sys
 import time
@@ -34,6 +36,7 @@ ROOT = Path(__file__).resolve().parent
 STATO = ROOT / "sentinella_visti.json"
 TIENI_ORE = 72          # dopo tre giorni un id visto si dimentica
 VERDETTI_AVVISO = ("COMPRA",)
+MAX_FOTO = 10           # un album Telegram ne tiene al massimo 10
 
 
 def carica_stato():
@@ -51,17 +54,79 @@ def salva_stato(visti):
     STATO.write_text(json.dumps(visti), encoding="utf-8")
 
 
-def manda(testo):
+def telegram():
     token = os.environ.get("TELEGRAM_TOKEN")
     chat = os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
         sys.exit("mancano TELEGRAM_TOKEN e/o TELEGRAM_CHAT_ID")
-    r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+    return f"https://api.telegram.org/bot{token}", chat
+
+
+def manda(testo):
+    base, chat = telegram()
+    r = requests.post(f"{base}/sendMessage",
                       data={"chat_id": chat, "text": testo, "parse_mode": "HTML",
                             "disable_web_page_preview": "false"}, timeout=30)
     if r.status_code != 200:
         print(f"Telegram HTTP {r.status_code}: {r.text[:200]}")
     return r.status_code == 200
+
+
+def foto_annuncio(s, iid):
+    """Le foto (800 px) dell'annuncio, nell'ordine del venditore.
+
+    La pagina contiene anche le foto di altri capi (simili, stesso venditore):
+    prendo solo il PRIMO elenco "photos", che e' quello dell'annuncio.
+    """
+    r = s.get(f"{tracker.CONFIG['site']}/items/{iid}", timeout=60)
+    if r.status_code != 200:
+        return []
+    t = r.text
+    i = t.find('photos\\":[')
+    if i < 0:
+        return []
+    i += len('photos\\":[')
+    livello, j = 1, i
+    while livello and j < len(t):          # fine dell'elenco: la ] che lo chiude
+        livello += {"[": 1, "]": -1}.get(t[j], 0)
+        j += 1
+    urls = re.findall(r'https://images1\.vinted\.net/t/[^"\\\s]+/f800/[^"\\\s]+', t[i:j])
+    return list(dict.fromkeys(urls))[:MAX_FOTO]
+
+
+def in_jpeg(dati):
+    """Vinted da' solo WebP: lo converto, Telegram lo vuole come foto."""
+    try:
+        from PIL import Image
+        out = io.BytesIO()
+        Image.open(io.BytesIO(dati)).convert("RGB").save(out, "JPEG", quality=88)
+        return out.getvalue()
+    except Exception:
+        return None
+
+
+def manda_con_foto(s, iid, testo):
+    """Album con le foto dell'annuncio e il testo sotto; se qualcosa va storto, solo testo."""
+    jpeg = []
+    for u in foto_annuncio(s, iid):
+        try:
+            r = requests.get(u, timeout=30)
+        except requests.RequestException:
+            continue
+        if r.status_code == 200 and (j := in_jpeg(r.content)):
+            jpeg.append(j)
+    if not jpeg:
+        return manda(testo)
+    base, chat = telegram()
+    media = [{"type": "photo", "media": f"attach://f{n}"} for n in range(len(jpeg))]
+    media[0].update(caption=testo, parse_mode="HTML")
+    files = {f"f{n}": (f"f{n}.jpg", j, "image/jpeg") for n, j in enumerate(jpeg)}
+    r = requests.post(f"{base}/sendMediaGroup",
+                      data={"chat_id": chat, "media": json.dumps(media)}, files=files, timeout=120)
+    if r.status_code != 200:
+        print(f"Telegram album HTTP {r.status_code}: {r.text[:200]} - mando solo il testo")
+        return manda(testo)
+    return True
 
 
 def esc(s):
@@ -97,7 +162,19 @@ def main():
     a = ap.parse_args()
 
     if a.test:
-        ok = manda("✅ Sentinella VintedTracker collegata: da ora ti scrivo qui le occasioni COMPRA.")
+        # prova tutto il percorso, foto comprese, sull'annuncio piu' nuovo della prima ricerca
+        s = tracker.session()
+        q = tracker.CONFIG["queries"][0]
+        params = [("order", "newest_first"), ("page", 1)]
+        params += [("brand_ids[]", b) for b in q.get("brand_ids", [])]
+        params += [("catalog[]", c) for c in q.get("catalog_ids", [])]
+        r = s.get(f"{tracker.CONFIG['site']}/catalog", params=params, timeout=60)
+        iid = next(iter(tracker.parse_items(r.text)), None)
+        testo = ("✅ <b>Sentinella collegata.</b> Questo e' un annuncio qualsiasi, "
+                 "solo per provare le foto: da ora ti scrivo qui le occasioni COMPRA.")
+        if iid:
+            testo += f"\n{tracker.CONFIG['site']}/items/{iid}"
+        ok = manda_con_foto(s, iid, testo) if iid else manda(testo)
         sys.exit(0 if ok else 1)
 
     con = sqlite3.connect(radar.DB_PATH)
@@ -134,9 +211,13 @@ def main():
             if o and o["verdetto"] in VERDETTI_AVVISO:
                 avvisi += 1
                 if a.prova:
-                    print(messaggio(o), end="\n\n")
+                    print(messaggio(o))
+                    print(f"  foto: {len(foto_annuncio(s, iid))}", end="\n\n")
                 else:
-                    manda(messaggio(o))
+                    manda_con_foto(s, iid, messaggio(o))
+                # la pagina dell'annuncio e' una richiesta in piu' a Vinted: stesso
+                # passo prudente del tracker, che prende 429 se corre
+                time.sleep(random.uniform(*tracker.CONFIG["item_delay_seconds"]))
         time.sleep(random.uniform(*tracker.CONFIG["delay_seconds"]))
 
     print(f"{nuovi} annunci nuovi, {avvisi} avvisi"

@@ -1,0 +1,55 @@
+name: Sentinella
+
+# Ogni 10 minuti guarda gli annunci piu' nuovi e manda su Telegram le
+# occasioni COMPRA. GitHub puo' ritardare i passaggi pianificati di qualche
+# minuto quando e' carico: 10 minuti sono la frequenza voluta, non garantita.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      prova_telegram:
+        description: "Manda solo un messaggio di prova su Telegram"
+        type: boolean
+        default: false
+
+concurrency:
+  group: sentinella
+  cancel-in-progress: false
+
+jobs:
+  guarda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      # gli id gia' visti stanno nella cache, non nel repo: niente commit ogni 10 minuti
+      - uses: actions/cache/restore@v4
+        with:
+          path: sentinella_visti.json
+          key: sentinella-${{ github.run_id }}
+          restore-keys: sentinella-
+
+      - name: Messaggio di prova
+        if: ${{ inputs.prova_telegram }}
+        run: python sentinella.py --test
+
+      - name: Guarda gli annunci nuovi
+        if: ${{ !inputs.prova_telegram }}
+        run: python sentinella.py
+
+      - uses: actions/cache/save@v4
+        if: ${{ !inputs.prova_telegram }}
+        with:
+          path: sentinella_visti.json
+          key: sentinella-${{ github.run_id }}

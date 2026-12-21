@@ -1,20 +1,20 @@
-[2026-12-21 07:43:50] === fetch ===
-[2026-12-21 07:43:51]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-21 07:43:51]   carhartt_giacche_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
-[2026-12-21 07:45:21]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-21 07:45:21]   carhartt_giacche_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
-[2026-12-21 07:46:51]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-21 07:46:51]   carhartt_giacche_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
-[2026-12-21 07:48:21]   carhartt_felpe_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-21 07:48:21]   carhartt_felpe_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
-[2026-12-21 07:49:51]   carhartt_felpe_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-21 07:49:51]   carhartt_felpe_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
-[2026-12-21 07:51:21]   carhartt_felpe_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-21 07:51:21]   carhartt_felpe_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
-[2026-12-21 07:52:51]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-21 07:52:51]   carhartt_jeans_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
-[2026-12-21 07:54:21]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-21 07:54:21]   carhartt_jeans_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
-[2026-12-21 07:55:51]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-21 07:55:51]   carhartt_jeans_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
-[2026-12-21 07:57:21] fetch: Vinted non risponde con dati, interrompo (probabile blocco dell'IP)
+[2026-12-21 19:19:43] === fetch ===
+[2026-12-21 19:19:43]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-21 19:19:43]   carhartt_giacche_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
+[2026-12-21 19:21:13]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-21 19:21:13]   carhartt_giacche_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
+[2026-12-21 19:22:43]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-21 19:22:43]   carhartt_giacche_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
+[2026-12-21 19:24:13]   carhartt_felpe_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-21 19:24:13]   carhartt_felpe_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
+[2026-12-21 19:25:45]   carhartt_felpe_uomo pagina 1 vuota (HTTP 200, 3762189 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Uomo Vestiti Maglioni e pullover Felpe e felpe con cappuccio Felpe e felpe con cappucci
+[2026-12-21 19:25:45]   carhartt_felpe_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
+[2026-12-21 19:27:17]   carhartt_felpe_uomo pagina 1 vuota (HTTP 200, 3825054 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Uomo Vestiti Maglioni e pullover Felpe e felpe con cappuccio Felpe e felpe con cappucci
+[2026-12-21 19:27:17]   carhartt_felpe_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
+[2026-12-21 19:28:48]   carhartt_jeans_uomo pagina 1 vuota (HTTP 200, 3837358 byte) |  Articoli | Vinted Passa al contenuto Catalogo Iscriviti | Accedi Vendi subito Lingua Italiano (Italian) IT Donna Uomo Articoli griffati Bambini Casa Elettronica Libri e media Hobby e collezionismo Sport Catalogo Pubblicità ‌ Uomo Vestiti Jeans Jeans Categoria Taglia Brand Condizioni Colore Motivo P
+[2026-12-21 19:28:48]   carhartt_jeans_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
+[2026-12-21 19:30:18]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-21 19:30:18]   carhartt_jeans_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
+[2026-12-21 19:31:49]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-21 19:31:49]   carhartt_jeans_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
+[2026-12-21 19:33:19] fetch: Vinted non risponde con dati, interrompo (probabile blocco dell'IP)

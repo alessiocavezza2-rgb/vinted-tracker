@@ -1,20 +1,20 @@
-[2026-12-29 22:45:28] === fetch ===
-[2026-12-29 22:45:28]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-29 22:45:28]   carhartt_giacche_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
-[2026-12-29 22:46:58]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-29 22:46:58]   carhartt_giacche_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
-[2026-12-29 22:48:28]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-29 22:48:28]   carhartt_giacche_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
-[2026-12-29 22:49:58]   carhartt_felpe_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-29 22:49:58]   carhartt_felpe_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
-[2026-12-29 22:51:28]   carhartt_felpe_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-29 22:51:28]   carhartt_felpe_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
-[2026-12-29 22:52:58]   carhartt_felpe_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-29 22:52:58]   carhartt_felpe_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
-[2026-12-29 22:54:29]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-29 22:54:29]   carhartt_jeans_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
-[2026-12-29 22:55:59]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-29 22:55:59]   carhartt_jeans_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
-[2026-12-29 22:57:29]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
-[2026-12-29 22:57:29]   carhartt_jeans_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
-[2026-12-29 22:58:59] fetch: Vinted non risponde con dati, interrompo (probabile blocco dell'IP)
+[2026-12-30 08:24:28] === fetch ===
+[2026-12-30 08:24:28]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-30 08:24:28]   carhartt_giacche_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
+[2026-12-30 08:25:58]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-30 08:25:58]   carhartt_giacche_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
+[2026-12-30 08:27:28]   carhartt_giacche_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-30 08:27:28]   carhartt_giacche_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
+[2026-12-30 08:28:58]   carhartt_felpe_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-30 08:28:58]   carhartt_felpe_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
+[2026-12-30 08:30:29]   carhartt_felpe_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-30 08:30:29]   carhartt_felpe_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
+[2026-12-30 08:31:59]   carhartt_felpe_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-30 08:31:59]   carhartt_felpe_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
+[2026-12-30 08:33:29]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-30 08:33:29]   carhartt_jeans_uomo: nessun annuncio (tentativo 1), attendo 90 s e rinnovo la sessione
+[2026-12-30 08:34:59]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-30 08:34:59]   carhartt_jeans_uomo: nessun annuncio (tentativo 2), attendo 90 s e rinnovo la sessione
+[2026-12-30 08:36:29]   carhartt_jeans_uomo pagina 1: HTTP 403 |  Vinted Please wait Enable JavaScript and cookies to continue &copy; Vinted.com 
+[2026-12-30 08:36:29]   carhartt_jeans_uomo: nessun annuncio (tentativo 3), attendo 90 s e rinnovo la sessione
+[2026-12-30 08:37:59] fetch: Vinted non risponde con dati, interrompo (probabile blocco dell'IP)
